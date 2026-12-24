@@ -212,10 +212,6 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 
 ## ✅ Project Status
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=for-the-badge)" alt="Project Completed"/>
-\</p>
-
 The SQL Data Warehouse project has been successfully completed, covering all three layers of the Medallion Architecture — Bronze, Silver, and Gold — along with data modeling and project documentation.
 
 ---
@@ -243,11 +239,8 @@ The MIT License is a permissive open-source license that allows users to use, co
 - The original copyright notice must be included.
 - The MIT License text must be included with copies or substantial portions of the project.
 
-For complete license terms, see the [**LICENSE**](LICENSE) file in this repository.
+For complete license terms, see the (LICENSE) file in this repository.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Open%20Source-MIT%20License-green?style=for-the-badge&logo=opensourceinitiative&logoColor=white](https://img.shields.io/badge/Open%20Source-MIT%20License-green?style=for-the-badge\&logo=opensourceinitiative\&logoColor=white)" alt="MIT License"/>
-\</p>
 
 ---
 
@@ -259,14 +252,4 @@ For complete license terms, see the [**LICENSE**](LICENSE) file in this reposito
 
 I am a B.Com student interested in Business Analysis, Data Analytics, and Business Intelligence. I am building practical skills through hands-on projects involving SQL, data management, and analytical problem-solving.
 
-\<p align="center">   \<a href="[https://github.com/somendra-analytics](https://github.com/somendra-analytics)">     \<img src="[https://img.shields.io/badge/GitHub-somendra--analytics-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-somendra--analytics-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/somendra-mani-tripathi-0a1a9639a/](https://www.linkedin.com/in/somendra-mani-tripathi-0a1a9639a/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a> \</p>
 
----
-
-\<p align="center">
-&#x20; \<strong>Built with SQL Server | Data Engineering | Analytics\</strong>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star!
-\</p>
